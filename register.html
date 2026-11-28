@@ -31,7 +31,7 @@ art_hero: ""
     <div class="venue-cards">
       <div class="venue-card" style="--c: #f5a9b8;">
         <span class="venue-label" data-es="Dónde">Where</span>
-        <span class="venue-value" data-es="Medina's fútbol bajo techo">Medina's Indoor Soccer</span>
+        <span class="venue-value" data-es="Medina's Indoor Soccer">Medina's Indoor Soccer</span>
         <span class="venue-sub">Denver, CO</span>
       </div>
       <div class="venue-card" style="--c: #5bcefa;">
@@ -64,6 +64,8 @@ art_hero: ""
       <span data-es="Lipstick Lovers es una liga solo para personas queer. Si no te identificas como queer, por favor no te inscribas.">Lipstick Lovers is a queer only league, if you do not identify as queer please do not register.</span>
       <label class="chip chip-full"><input type="checkbox" name="confirm_queer" value="Yes" required><span><span data-es="Confirmo que soy queer">I confirm I'm queer</span> <span class="req">*</span></span></label>
     </div>
+
+    <p class="reg-hint"><span data-es="Lipstick Lovers es una liga para mayores de 18 años. Para consideraciones especiales, escribe a">Lipstick Lovers is an 18+ league. For special consideration, please email</span> <a href="mailto:{{ site.league_email }}">{{ site.league_email }}</a>.</p>
   </fieldset>
 
   <!-- ===== About You ===== -->
@@ -186,6 +188,12 @@ art_hero: ""
       <p class="reg-agreements reg-media" data-es="{{ r.media_disclaimer_es | default: r.media_disclaimer | escape }}">{{ r.media_disclaimer }}</p>
       <label class="chip"><input type="checkbox" name="agree_media" value="Yes" required><span><span data-es="He leído el aviso sobre fotos y videos">I've read the media disclaimer</span> <span class="req">*</span></span></label>
     </div>
+  </fieldset>
+
+  <!-- ===== Discord ===== -->
+  <fieldset>
+    <legend>Discord</legend>
+    <p class="reg-hint" data-es="Usamos Discord para la comunicación de la liga, eventos y más. Después de enviar tu inscripción, únete al canal con el enlace que te damos y busca ahí la información.">We use Discord for league communication, events and more. After you submit your registration, please join the channel with the link provided and look there for information.</p>
   </fieldset>
 
   <!-- ===== Payment ===== -->
