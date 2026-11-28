@@ -206,6 +206,7 @@ art_hero: ""
     <div class="reg-q">
       <span><span data-es="¿Cuánto puedes pagar?">How much are you able to pay?</span> <span class="req">*</span></span>
       <span class="reg-hint" data-es="Escala variable basada en el costo de la temporada de ${{ r.season_cost }}. Paga lo que te funcione; pagar de más ayuda a quienes necesitan apoyo económico.">Sliding scale based on the ${{ r.season_cost }} season cost. Pay what works for you, paying extra helps to support players who need financial assistance.</span>
+      <a class="reg-hint" href="https://www.embracingequity.org/post/embracing-an-equitable-sliding-scale" target="_blank" rel="noopener" data-es="¿Cómo funciona una escala variable?">How does a sliding scale work?</a>
       <div class="choice-row">
         {% for pct in r.payment_tiers %}
         {% assign amt = r.season_cost | times: pct | divided_by: 100.0 | round %}
