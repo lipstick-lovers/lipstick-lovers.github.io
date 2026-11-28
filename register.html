@@ -65,7 +65,10 @@ art_hero: ""
       <label class="chip chip-full"><input type="checkbox" name="confirm_queer" value="Yes" required><span><span data-es="Confirmo que soy queer">I confirm I'm queer</span> <span class="req">*</span></span></label>
     </div>
 
-    <p class="reg-hint"><span data-es="Lipstick Lovers es una liga para mayores de 18 años. Para consideraciones especiales, escribe a">Lipstick Lovers is an 18+ league. For special consideration, please email</span> <a href="mailto:{{ site.league_email }}">{{ site.league_email }}</a>.</p>
+    <div class="reg-q">
+      <span><span data-es="Lipstick Lovers es una liga para mayores de 18 años. Para consideraciones especiales, escribe a">Lipstick Lovers is an 18+ league. For special consideration, please email</span> <a href="mailto:{{ site.league_email }}">{{ site.league_email }}</a>.</span>
+      <label class="chip chip-full"><input type="checkbox" name="confirm_18" value="Yes" required><span><span data-es="Confirmo que tengo 18 años o más">I confirm I'm 18 or older</span> <span class="req">*</span></span></label>
+    </div>
   </fieldset>
 
   <!-- ===== About You ===== -->
