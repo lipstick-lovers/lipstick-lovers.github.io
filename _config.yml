@@ -29,7 +29,7 @@ registration:
   open: false
   button_text: "Register Now"
   url: "https://lipstick-lovers.github.io/register-x7k2q9/"   # hidden link, only share it directly
-  script_url: ""   # Google Apps Script web app URL (ends in /exec)
+  script_url: "https://script.google.com/macros/s/AKfycbw3ypNi5xHOSwodq1M_YzX84NIRIRk3y99vs5riaDENkcLQvW15y4iEKAM2H7KsE4Yykg/exec"   # Google Apps Script web app URL (ends in /exec)
 
 # ----- Contact -----
 league_email: "denverlipsticklovers@gmail.com"   # shared league inbox
